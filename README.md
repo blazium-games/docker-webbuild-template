@@ -81,7 +81,7 @@ TAG=latest                             # Image tag (default: latest)
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/blazium-engine/docker-webbuild-template.git
+git clone https://github.com/blazium-games/docker-webbuild-template.git
 cd docker-webbuild-template
 ```
 
